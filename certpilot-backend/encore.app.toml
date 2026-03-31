@@ -1,0 +1,6 @@
+id = "certpilot"
+lang = "typescript"
+
+[build]
+  [build.typescript]
+    target = "es2022"
